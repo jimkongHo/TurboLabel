@@ -1,0 +1,43 @@
+TurboLabel — 第三方组件声明（NOTICE）
+
+Copyright 2026 TurboLabel contributors
+本源码按 Apache License 2.0 授权（见 LICENSE）。
+
+本文件列出仓库内包含的、版权归第三方所有的资源。各组件的许可证全文见其上游仓库。
+
+1. resources/providers/*-color.svg（agnes-color.svg 除外，见第 2 条）
+   来源：@lobehub/icons（https://github.com/lobehub/lobe-icons）
+   版权：Copyright (c) LobeHub
+   许可证：MIT License（https://opensource.org/licenses/MIT）
+
+   MIT License
+
+   Copyright (c) LobeHub
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. resources/providers/agnes-color.svg
+   来源：Agnes（https://agnes-ai.com）官方图标，随内置提供商 Agnes 一并提供。
+   版权与商标归 Agnes AI 及其所有者所有，仅用于标识对应的 API 服务，不表示背书；
+   如权利方提出异议，将移除该图标并改用文字标识。
+
+3. 各模型提供商名称与 Logo 为其各自所有者的商标，仅用于标识对应的 API 服务，不表示背书。
+
+4. 本仓库不包含任何模型权重文件；用户通过程序下载的权重（YOLO / SAM 2.1 / BiRefNet 等）受其各自许可证约束，
+   详见 README「第三方组件与模型权重」。

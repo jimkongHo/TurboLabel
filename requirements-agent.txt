@@ -1,0 +1,8 @@
+# Label Agent 可选依赖（图片处理、多边形布尔运算等）
+# pip install -r requirements-agent.txt
+
+numpy>=1.20.0
+Pillow>=9.0.0
+opencv-python>=4.5.0
+shapely>=2.0.0
+openpyxl>=3.0.0

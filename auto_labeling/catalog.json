@@ -1,0 +1,345 @@
+{
+  "schema": "turbolabel/catalog@1",
+  "note": "sha256 留空表示下载后不校验（可用 tools/fill_catalog_hashes.py 按实际下载内容补全）；urls 按顺序回退（国内网络 gh-proxy 镜像优先，GitHub 直连兜底）。各模型权重的许可见 configs/*.json 的 license_note（YOLO 系列为 AGPL-3.0，商用需 Ultralytics 授权；本仓库只提供下载地址，不随仓库分发权重）",
+  "models": [
+    {
+      "id": "yolo11s_det_coco",
+      "files": [
+        {
+          "name": "yolo11s.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.4.4/yolo11s.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.4.4/yolo11s.onnx"
+          ],
+          "sha256": "2d0b24121b2c02f3ef543f96f51f356b2b38ab9bdd0a7dd6d1e151cc02820853",
+          "size": 37998627
+        }
+      ]
+    },
+    {
+      "id": "yolo11s_seg_coco",
+      "files": [
+        {
+          "name": "yolo11s-seg.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.4.4/yolo11s-seg.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.4.4/yolo11s-seg.onnx"
+          ],
+          "sha256": "bbb24cf2a4fda2327a0cf56592bfce714ee46fc2ca9a57174ed90d60563ecd9b",
+          "size": 40621333
+        }
+      ]
+    },
+    {
+      "id": "yolo26s_det_coco",
+      "files": [
+        {
+          "name": "yolo26s.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v3.0.0/yolo26s.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v3.0.0/yolo26s.onnx"
+          ],
+          "sha256": "45a93cf85e41ad90c9249ce1303da8fa7a163be25aeda00f5b69a1b30ba66e58",
+          "size": 38239406
+        }
+      ]
+    },
+    {
+      "id": "yolo26s_seg_coco",
+      "files": [
+        {
+          "name": "yolo26s-seg.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v3.0.0/yolo26s-seg.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v3.0.0/yolo26s-seg.onnx"
+          ],
+          "sha256": "7d192ff6b89647bf350a9e2bc9a34813c55d20ad029dbb9180ef008121f15411",
+          "size": 41852322
+        }
+      ]
+    },
+    {
+      "id": "yolo26n_obb_dota",
+      "files": [
+        {
+          "name": "yolo26n-obb.onnx",
+          "urls": [
+            "https://gh-proxy.com/https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-obb.onnx",
+            "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-obb.onnx"
+          ],
+          "sha256": "02f7c539600296d7389341280beb82da810b15dc09c54cf2bc70f7f610331b38",
+          "size": 10207250
+        }
+      ]
+    },
+    {
+      "id": "yolo26s_obb_dota",
+      "files": [
+        {
+          "name": "yolo26s-obb.onnx",
+          "urls": [
+            "https://gh-proxy.com/https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-obb.onnx",
+            "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-obb.onnx"
+          ],
+          "sha256": "3ed01d7184f409a54798dfc1be623551d5ab9707112ab98364379b218c10405e",
+          "size": 39280576
+        }
+      ]
+    },
+    {
+      "id": "yolo26n_text_obb",
+      "files": [
+        {
+          "name": "yolo26n-text.onnx",
+          "urls": [
+            "https://gh-proxy.com/https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-text.onnx",
+            "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-text.onnx"
+          ],
+          "sha256": "4bc75544be57a2cd39b67b50798068d33f7ae88b4d81c137ee081339e1a3ca0d",
+          "size": 10038188
+        }
+      ]
+    },
+    {
+      "id": "yolo26s_text_obb",
+      "files": [
+        {
+          "name": "yolo26s-text.onnx",
+          "urls": [
+            "https://gh-proxy.com/https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-text.onnx",
+            "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-text.onnx"
+          ],
+          "sha256": "94eeb9f421086462ec96b98e6c6ee90d5a767c859f26141343501f9ed039dfce",
+          "size": 39258405
+        }
+      ]
+    },
+    {
+      "id": "sam2_hiera_small",
+      "files": [
+        {
+          "name": "sam2.1_hiera_small.encoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_small.encoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_small.encoder.onnx"
+          ],
+          "sha256": "bbc792c20a57dc2be958af80fccb358bb02b95dce61ab80086e891502ce888b4",
+          "size": 162703493
+        },
+        {
+          "name": "sam2.1_hiera_small.decoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_small.decoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_small.decoder.onnx"
+          ],
+          "sha256": "49f2c7ab411de0eebc210c4b11e5250919bdc5db129cc1e5255852e777ed18ce",
+          "size": 20640886
+        }
+      ]
+    },
+    {
+      "id": "sam2_hiera_large",
+      "files": [
+        {
+          "name": "sam2.1_hiera_large.encoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_large.encoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_large.encoder.onnx"
+          ],
+          "sha256": "",
+          "size": 889361980
+        },
+        {
+          "name": "sam2.1_hiera_large.decoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_large.decoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_large.decoder.onnx"
+          ],
+          "sha256": "",
+          "size": 20640910
+        }
+      ]
+    },
+    {
+      "id": "yolov8n_det_coco",
+      "files": [
+        {
+          "name": "yolov8n.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v0.1.0/yolov8n.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v0.1.0/yolov8n.onnx"
+          ],
+          "sha256": "e0bd17e5cb5aeccbb0cf89c9bf8b8425c5bf36f835ccd323dc8beeb235c9ce23",
+          "size": 12805802
+        }
+      ]
+    },
+    {
+      "id": "yolov8n_seg_coco",
+      "files": [
+        {
+          "name": "yolov8n-seg.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v0.1.0/yolov8n-seg.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v0.1.0/yolov8n-seg.onnx"
+          ],
+          "sha256": "",
+          "size": 13821992
+        }
+      ]
+    },
+    {
+      "id": "yolov8m_det_coco",
+      "files": [
+        {
+          "name": "yolov8m.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v0.1.0/yolov8m.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v0.1.0/yolov8m.onnx"
+          ],
+          "sha256": "c4ae27606172c7eefacbbe7de4a0f3659aa7bf7f5d4700407b0c2d5c93f6b44c",
+          "size": 103750859
+        }
+      ]
+    },
+    {
+      "id": "yolo12n_det_coco",
+      "files": [
+        {
+          "name": "yolo12n.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v3.0.0/yolo12n.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v3.0.0/yolo12n.onnx"
+          ],
+          "sha256": "0e09d894d4f6b576f619507c825e289197eaf60bea7637eb68d8bdb89867b536",
+          "size": 10617247
+        }
+      ]
+    },
+    {
+      "id": "sam2_hiera_tiny",
+      "files": [
+        {
+          "name": "sam2.1_hiera_tiny.encoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_tiny.encoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_tiny.encoder.onnx"
+          ],
+          "sha256": "",
+          "size": 134261315
+        },
+        {
+          "name": "sam2.1_hiera_tiny.decoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_tiny.decoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_tiny.decoder.onnx"
+          ],
+          "sha256": "",
+          "size": 20640886
+        }
+      ]
+    },
+    {
+      "id": "sam2_hiera_base",
+      "files": [
+        {
+          "name": "sam2.1_hiera_base_plus.encoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_base_plus.encoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_base_plus.encoder.onnx"
+          ],
+          "sha256": "",
+          "size": 339781223
+        },
+        {
+          "name": "sam2.1_hiera_base_plus.decoder.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_base_plus.decoder.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.5.0/sam2.1_hiera_base_plus.decoder.onnx"
+          ],
+          "sha256": "",
+          "size": 20640886
+        }
+      ]
+    },
+    {
+      "id": "birefnet_general_lite",
+      "files": [
+        {
+          "name": "BiRefNet-general-bb_swin_v1_tiny-epoch_232.onnx",
+          "urls": [
+            "https://github.com/ZhengPeng7/BiRefNet/releases/download/v1/BiRefNet-general-bb_swin_v1_tiny-epoch_232.onnx",
+            "https://gh-proxy.com/https://github.com/ZhengPeng7/BiRefNet/releases/download/v1/BiRefNet-general-bb_swin_v1_tiny-epoch_232.onnx"
+          ],
+          "sha256": "5600024376f572a557870a5eb0afb1e5961636bef4e1e22132025467d0f03333",
+          "size": 224005088
+        }
+      ]
+    },
+    {
+      "id": "birefnet_general",
+      "files": [
+        {
+          "name": "BiRefNet-general-epoch_244.onnx",
+          "urls": [
+            "https://github.com/ZhengPeng7/BiRefNet/releases/download/v1/BiRefNet-general-epoch_244.onnx",
+            "https://gh-proxy.com/https://github.com/ZhengPeng7/BiRefNet/releases/download/v1/BiRefNet-general-epoch_244.onnx"
+          ],
+          "sha256": "",
+          "size": 972666916
+        }
+      ]
+    },
+    {
+      "id": "yolo11s_sam2_combo",
+      "files": [
+        {
+          "name": "yolo11s.onnx",
+          "urls": [
+            "https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.4.4/yolo11s.onnx",
+            "https://gh-proxy.com/https://github.com/CVHub520/X-AnyLabeling/releases/download/v2.4.4/yolo11s.onnx"
+          ],
+          "sha256": "2d0b24121b2c02f3ef543f96f51f356b2b38ab9bdd0a7dd6d1e151cc02820853",
+          "size": 37998627
+        }
+      ]
+    },
+    {
+      "id": "sam2_video_tiny",
+      "local_export": true,
+      "note": "本地导出资产（无公网下载源）：缺失/校验失败时按 docs/SAM2视频模型导出.md 自行导出；跟踪面板后端档「SAM2 视频记忆」使用",
+      "files": [
+        {
+          "name": "image_encoder.onnx",
+          "urls": [],
+          "sha256": "0c1600026b126c257f5d85ad3ba047ac9a3ee8b6b2d103adc2659420c3b9b8a0",
+          "size": 109416294
+        },
+        {
+          "name": "memory_attention.onnx",
+          "urls": [],
+          "sha256": "cb605a00c0eb2e9f4c0a75c7348717dc6f0da2293d5f07799528dc1138e4b52d",
+          "size": 40591558
+        },
+        {
+          "name": "image_decoder.onnx",
+          "urls": [],
+          "sha256": "c906684a4d1bec73cf8d039768bb9a425f84cd51a894e62cc532a701c5fcf9bc",
+          "size": 26089081
+        },
+        {
+          "name": "memory_encoder.onnx",
+          "urls": [],
+          "sha256": "43152d9dc9e4d5ed14f8dcabb06f6fee3a8eedaa8343ec8c54aa31f4dca47616",
+          "size": 5591468
+        },
+        {
+          "name": "mem_aux.npz",
+          "urls": [],
+          "sha256": "",
+          "size": 1302
+        }
+      ]
+    }
+  ]
+}

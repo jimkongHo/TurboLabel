@@ -1,0 +1,9 @@
+# AI 自动标注可选依赖（纯 CPU）
+# 安装：pip install -r requirements-auto.txt
+# 说明：
+# - 不引入 ultralytics / torch（AGPL 许可规避 + 轻量化），全部走 ONNX 推理；
+# - 不引入 pyyaml（模型配置为 JSON，标准库解析）；
+# - onnxruntime 与 onnxruntime-directml 两包互斥，本项目固定纯 CPU，装 onnxruntime 即可。
+onnxruntime>=1.17
+numpy>=1.24
+opencv-python>=4.8

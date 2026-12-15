@@ -1,0 +1,35 @@
+# 模型权重不入库（在线下载，见 auto_labeling/catalog.json）
+models/
+sam/
+*.part
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# 打包 / 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 密钥与本地配置（可能含内网地址或 API Key），只在本机配置
+.env
+version.json
+update_manifest.txt
+
+# 运行时产物
+*.tmp
+*.log
+
+# 内部设计记录与扫描报告（仅本地保存，不随开源仓库分发）
+自动标注方案设计.md
+跟踪标注方案设计.md
+第三方代码相似度扫描报告.md
+设计参考/

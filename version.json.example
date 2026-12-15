@@ -1,0 +1,12 @@
+{
+  "_说明": "可选的自建更新源。程序默认从 GitHub Releases 检查更新；仅当设置环境变量 TURBOLABEL_UPDATE_MANIFEST 或程序目录 update_manifest.txt 指向本文件时才使用。package_url / release_url 为 https 地址，package_unc / folder_unc 为本地或共享盘路径，二者任选其一。",
+  "version": "1.00.01",
+  "release_date": "2026-11-01",
+  "changelog": [
+    "首个纳入版本号的发布版本"
+  ],
+  "package_url": "https://<自建服务器>/TurboLabel/releases/TurboLabel-1.00.01.zip",
+  "release_url": "https://<自建服务器>/TurboLabel/releases",
+  "folder_unc": "\\\\<服务器地址或共享盘>\\TurboLabel\\releases",
+  "package_unc": "\\\\<服务器地址或共享盘>\\TurboLabel\\releases\\TurboLabel-1.00.01.zip"
+}

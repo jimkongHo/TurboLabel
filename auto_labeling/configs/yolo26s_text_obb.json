@@ -1,0 +1,29 @@
+{
+  "schema": "turbolabel/model@1",
+  "model_type": "yolo_obb",
+  "id": "yolo26s_text_obb",
+  "title": "YOLO26s 文本检测（旋转框）",
+  "vendor": "Ultralytics",
+  "license_note": "权重 AGPL-3.0：仅在线下载，不随仓库分发；商用请自行评估许可",
+  "license_confirm": true,
+  "note": "场景文字检测（COCO-Text / HierText 训练），只框出不识字：每个文本行输出一个旋转矩形（rotaterect），可切换为矩形/多边形",
+  "weights": {
+    "main": "yolo26s-text.onnx"
+  },
+  "params": {
+    "input_size": 640,
+    "confidence": 0.25,
+    "nms_iou": 0.45,
+    "mask_epsilon": 0.002,
+    "max_det": 300
+  },
+  "labels": [
+    "text"
+  ],
+  "enabled_labels": [],
+  "runtime": {
+    "device": "cpu",
+    "num_threads": 0
+  },
+  "end2end": true
+}

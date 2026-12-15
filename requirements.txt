@@ -1,0 +1,15 @@
+# TurboLabel 运行必需依赖
+# 安装：pip install -r requirements.txt
+#
+# PySide6 为 LGPL-3.0 许可（含 shiboken6）。不要换成 PyQt6（GPL-3.0 / 商业双许可），
+# 也不要引入 QScintilla（GPL-3.0 / 商业双许可）——与本项目 Apache-2.0 开源发布不兼容。
+# QtSvg / QtMultimedia 随 PySide6 的 Addons 一起安装，无需单独列出。
+PySide6>=6.6
+
+# 可选：系统深色模式自动检测（缺失时回退到 Windows 注册表读取，再不行默认浅色）
+darkdetect>=0.8; python_version >= "3.9"
+
+# 可选功能依赖按需安装：
+#   requirements-auto.txt    AI 自动标注（ONNX 推理）
+#   requirements-agent.txt   AI 助理（图片处理、多边形布尔运算）
+#   requirements-ml.txt      错误标签机器检测（PyTorch）

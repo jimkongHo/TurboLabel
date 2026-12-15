@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 字节编译全部源码（语法检查）
+        run: python -m compileall -q .
+      - name: 运行不依赖 Qt 的冒烟测试
+        run: python tests/smoke_agent_kb.py

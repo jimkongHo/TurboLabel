@@ -1,0 +1,43 @@
+{
+  "schema": "turbolabel/model@1",
+  "model_type": "yolo_obb",
+  "id": "yolo26n_obb_dota",
+  "title": "YOLO26n 旋转框检测 (DOTAv1)",
+  "vendor": "Ultralytics",
+  "license_note": "权重 AGPL-3.0：仅在线下载，不随仓库分发；商用请自行评估许可",
+  "license_confirm": true,
+  "note": "航拍/遥感有向目标检测，输出旋转矩形（rotaterect），可切换为矩形/多边形",
+  "weights": {
+    "main": "yolo26n-obb.onnx"
+  },
+  "params": {
+    "input_size": 1024,
+    "confidence": 0.25,
+    "nms_iou": 0.45,
+    "mask_epsilon": 0.002,
+    "max_det": 300
+  },
+  "labels": [
+    "plane",
+    "ship",
+    "storage tank",
+    "baseball diamond",
+    "tennis court",
+    "basketball court",
+    "ground track field",
+    "harbor",
+    "bridge",
+    "large vehicle",
+    "small vehicle",
+    "helicopter",
+    "roundabout",
+    "soccer ball field",
+    "swimming pool"
+  ],
+  "enabled_labels": [],
+  "runtime": {
+    "device": "cpu",
+    "num_threads": 0
+  },
+  "end2end": true
+}

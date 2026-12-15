@@ -1,0 +1,19 @@
+{
+  "schema": "turbolabel/model@1",
+  "model_type": "sam2",
+  "id": "sam2_hiera_tiny",
+  "title": "Segment Anything 2.1 (Tiny)",
+  "vendor": "Meta",
+  "license_note": "Apache-2.0",
+  "weights": {
+    "encoder": "sam2.1_hiera_tiny.encoder.onnx",
+    "decoder": "sam2.1_hiera_tiny.decoder.onnx"
+  },
+  "params": {
+    "mask_epsilon": 0.001
+  },
+  "runtime": {
+    "device": "cpu",
+    "num_threads": 0
+  }
+}

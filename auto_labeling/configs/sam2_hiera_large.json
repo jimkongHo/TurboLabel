@@ -1,0 +1,19 @@
+{
+  "schema": "turbolabel/model@1",
+  "model_type": "sam2",
+  "id": "sam2_hiera_large",
+  "title": "Segment Anything 2.1 (Large)",
+  "vendor": "Meta",
+  "license_note": "Apache-2.0",
+  "weights": {
+    "encoder": "sam2.1_hiera_large.encoder.onnx",
+    "decoder": "sam2.1_hiera_large.decoder.onnx"
+  },
+  "params": {
+    "mask_epsilon": 0.001
+  },
+  "runtime": {
+    "device": "cpu",
+    "num_threads": 0
+  }
+}

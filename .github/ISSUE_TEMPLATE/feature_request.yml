@@ -1,0 +1,31 @@
+name: 功能建议
+about: 提出新功能或对现有功能的改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景
+      description: 在什么情况下遇到了什么不便，或希望解决什么问题
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 期望的方案
+      description: 你希望程序怎么做（交互方式、菜单位置、输出格式等）
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 其他可选方案
+      description: 可选。你考虑过的其他做法，以及为什么没有选择
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过已有的 Issue，没有重复的建议
+          required: true

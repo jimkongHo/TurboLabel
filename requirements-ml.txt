@@ -1,0 +1,14 @@
+# 机器检测错误标签功能（可选安装）
+# conda 示例:
+#   conda create -n turbolabel-ml python=3.10
+#   conda activate turbolabel-ml
+#   conda install pytorch=2.13 torchvision=0.28 cpuonly -c pytorch
+#   pip install -r requirements-ml.txt
+
+# 注意: torchvision 0.29+ 改用 _C_stable 扩展，PyInstaller 内置 hook 无法收集，
+# 会导致打包后机器审核报 "operator torchvision::nms does not exist"。故锁在 0.28。
+torch>=2.13,<2.14
+torchvision>=0.28,<0.29
+numpy>=1.20.0
+Pillow>=9.0.0
+scikit-learn>=1.0.0
