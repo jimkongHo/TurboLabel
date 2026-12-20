@@ -51,7 +51,6 @@ python TurboLabel.py
 ## 使用文档
 
 - [TurboLabel 使用手册](docs/知识库/TurboLabel知识库.md)：按界面逐个说明每个按钮、菜单项与快捷键，程序内「帮助 → 帮助说明」展示的也是这份文档。
-- [SAM2 视频模型导出](docs/SAM2视频模型导出.md)：仅在使用跟踪标注的「SAM2 视频记忆」后端时需要阅读。
 - [更新记录](CHANGELOG.md)
 
 ## 常见问题
