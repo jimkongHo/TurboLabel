@@ -83,8 +83,9 @@ python TurboLabel.py
 如果确实想请作者喝杯咖啡，也可以自愿扫码赞赏。完全自愿，不影响项目免费使用，也不影响正常维护。
 
 <p>
-  <img width="128" height="128" alt="20261220-232254" src="https://github.com/user-attachments/assets/e9b63a61-8d34-4b64-a8c0-ddfa298f2330" />
-  <img width="128" height="128" alt="20261220-232301" src="https://github.com/user-attachments/assets/9073831f-d76d-41cf-9762-77192b5f2796" />
+<img width="745" height="710" alt="20261220-232835" src="https://github.com/user-attachments/assets/68a1c382-ef1f-4f56-98bf-7acb025a7012" />
+<img width="1080" height="1210" alt="20261220-232839" src="https://github.com/user-attachments/assets/55587eb1-58c1-48bc-97ab-d43d28563072" />
+
 
   
 </p>
