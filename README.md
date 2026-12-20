@@ -76,6 +76,22 @@ python TurboLabel.py
   各模型的许可见 `auto_labeling/configs/*.json` 的 `license_note` 字段。清单中的 ONNX 权重文件来自各模型作者或开源项目（如 Ultralytics、X-AnyLabeling、BiRefNet）的 GitHub Releases，仅作为下载源引用，不涉及其代码。
 - 跟踪标注的「SAM2 视频记忆」后端没有在线下载地址，需自行导出，步骤见 [docs/SAM2视频模型导出.md](docs/SAM2视频模型导出.md)。
 
+## 如果这个项目帮到了你
+
+你可以不花一分钱支持它：点个 Star、分享给朋友、提 Issue、补文档、发 PR。
+
+如果确实想请作者喝杯咖啡，也可以自愿扫码赞赏。完全自愿，不影响项目免费使用，也不影响正常维护。
+
+<p>
+  <img width="128" height="128" alt="20261220-232254" src="https://github.com/user-attachments/assets/e9b63a61-8d34-4b64-a8c0-ddfa298f2330" />
+  <img width="128" height="128" alt="20261220-232301" src="https://github.com/user-attachments/assets/9073831f-d76d-41cf-9762-77192b5f2796" />
+
+  
+</p>
+
+谢谢你的支持。
+
+
 ## 参与贡献
 
 发现问题或有改进建议，欢迎提交 [Issue](https://github.com/jimkongHo/TurboLabel/issues)；想贡献代码请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，其中说明了开发约定、更新记录（CHANGELOG）规则与发版流程。
