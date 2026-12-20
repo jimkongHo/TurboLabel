@@ -1,5 +1,5 @@
 # TurboLabel
-<img width="1536" height="1536" alt="TurboLabel" src="https://github.com/user-attachments/assets/d27a8737-905d-4e85-8cfa-be912697a751" />
+<img width="512" height="512" alt="up" src="https://github.com/user-attachments/assets/9a1b2537-33d4-49cb-b824-0b7242b8dd47" />
 
 开源的桌面标注与审核工具：直接读写 [LabelMe](https://github.com/wkentaro/labelme) 格式的 JSON 标注文件，集标注、审核抽检、批量修改、AI 辅助标注于一体，界面全中文。
 
