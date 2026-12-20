@@ -1,6 +1,5 @@
 # TurboLabel
-<img width="512" height="512" alt="up" src="https://github.com/user-attachments/assets/9a1b2537-33d4-49cb-b824-0b7242b8dd47" />
-
+<img width="256" height="256" alt="up" src="https://github.com/user-attachments/assets/1db5f929-6af8-4b20-9326-15bcfb4cb262" />
 开源的桌面标注与审核工具：直接读写 [LabelMe](https://github.com/wkentaro/labelme) 格式的 JSON 标注文件，集标注、审核抽检、批量修改、AI 辅助标注于一体，界面全中文。
 
 - **标注 + 审核一体**：在同一界面画框、改轮廓、改标签，也能对整个目录抽检、判定、记录审核耗时并导出报告。
