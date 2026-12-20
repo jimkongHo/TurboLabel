@@ -80,7 +80,7 @@ python TurboLabel.py
 
 你可以不花一分钱支持它：点个 Star、分享给朋友、提 Issue、补文档、发 PR。
 
-如果确实想请作者喝杯咖啡，也可以自愿扫码赞赏。完全自愿，不影响项目免费使用，也不影响正常维护。
+如果愿意请作者喝杯咖啡，也可以自愿扫码赞赏。完全自愿，不影响项目免费使用，也不影响正常维护。
 
 <p>
 <img width="508" height="256" alt="20261220-232301" src="https://github.com/user-attachments/assets/b637120d-c70f-47f2-b6fc-6546138b72fd" />
