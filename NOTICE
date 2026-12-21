@@ -41,3 +41,6 @@ Copyright 2026 TurboLabel contributors
 
 4. 本仓库不包含任何模型权重文件；用户通过程序下载的权重（YOLO / SAM 2.1 / BiRefNet 等）受其各自许可证约束，
    详见 README「第三方组件与模型权重」。
+
+5. 本程序运行时依赖 PySide6 / Qt（LGPL-3.0）、numpy（BSD-3-Clause）、OpenCV（Apache-2.0）、onnxruntime（MIT），
+   版权归其各自所有者所有，许可证全文见仓库 licenses/ 目录。

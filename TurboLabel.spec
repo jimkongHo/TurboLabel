@@ -21,6 +21,10 @@ a = Analysis(
         ('auto_labeling/catalog.json', 'auto_labeling'),
         # 知识库（帮助说明 + AI 助理知识库问答的检索来源）
         ('docs/知识库', 'docs/知识库'),
+        # 第三方许可证全文 + 本项目 LICENSE/NOTICE（分发 exe 时满足 LGPL「随程序附上许可证」要求）
+        ('licenses', 'licenses'),
+        ('LICENSE', '.'),
+        ('NOTICE', '.'),
     ],
     hiddenimports=[
         # 懒加载的卫星包/面板（方法内 import，显式声明避免漏收集）
