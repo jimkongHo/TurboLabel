@@ -45,7 +45,7 @@ AI 助理：一句中文描述需求，批量修改整个目录的标注，执�
 
 ### 安装并运行
 
-**方式一（推荐给非开发者）**：到 [Releases](https://github.com/jimkongHo/TurboLabel/releases/latest) 下载 `TurboLabel.zip`（约 540 MB，内附第三方许可证全文），解压后双击 `TurboLabel\TurboLabel.exe`，无需安装 Python。
+**方式一（推荐给非开发者）**：到 [Releases](https://github.com/jimkongHo/TurboLabel/releases/latest) 下载 `TurboLabel-1.00.01.zip`（约 540 MB，内附第三方许可证全文），解压后双击 `TurboLabel\TurboLabel.exe`，无需安装 Python。
 
 **方式二（源码运行）**：
 
@@ -129,11 +129,11 @@ python TurboLabel.py
 
 ## 许可证
 
-本项目源代码采用 [Apache License 2.0](LICENSE) 开源，版权归 TurboLabel 贡献者所有（`Copyright 2026 TurboLabel contributors`）。
+本项目源代码采用 [Apache License 2.0](LICENSE) 开源，版权归 jimkongHo 所有（`Copyright 2026 jimkongHo`），项目地址 https://github.com/jimkongHo/TurboLabel 。
 
 - 可自由使用、修改、分发与商用，需保留 `LICENSE` 与 `NOTICE` 文件，并在修改过的文件中注明。
 - 包含明确的专利授权与专利 retaliation 条款。
 - **第三方许可证合规**：程序运行时依赖的 PySide6 / Qt（LGPL-3.0）、numpy（BSD-3-Clause）、OpenCV（Apache-2.0）、onnxruntime（MIT）等第三方库，均遵循其各自的许可证，不在本许可范围内；许可证全文与源码获取地址见 [`licenses/`](licenses/)。
   - TurboLabel 以动态链接方式使用 PySide6 / Qt，不修改 Qt 库本身；你有权按 LGPL-3.0 用兼容版本的 Qt / PySide6 替换随发行包提供的那一份，TurboLabel 不做任何技术手段阻止这种替换，对应版本的 Qt 源码获取地址见 `licenses/README.md`。
 - 用户自行下载的模型权重受其各自的许可证约束，不在本许可范围内；其中 YOLO 系列权重为 AGPL-3.0（见上节）。
-- 「TurboLabel」名称及图标为项目所有者的标识，本许可证不授予其商标使用权。
+- 「TurboLabel」名称及图标为项目所有者 jimkongHo 的标识，本许可证不授予其商标使用权；基于本项目修改后的衍生版本请勿以「TurboLabel」名义发布。
