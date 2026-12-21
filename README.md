@@ -45,7 +45,7 @@ AI 助理：一句中文描述需求，批量修改整个目录的标注，执�
 
 ### 安装并运行
 
-**方式一（推荐给非开发者）**：到 [Releases](https://github.com/jimkongHo/TurboLabel/releases/latest) 下载对应版本的 Windows 压缩包（如 `TurboLabel.-v1.00.01-win.7z`），解压后双击 `TurboLabel.exe`。
+**方式一（推荐给非开发者）**：到 [Releases](https://github.com/jimkongHo/TurboLabel/releases/latest) 下载 `TurboLabel.zip`（约 540 MB，内附第三方许可证全文），解压后双击 `TurboLabel\TurboLabel.exe`，无需安装 Python。
 
 **方式二（源码运行）**：
 
