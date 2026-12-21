@@ -1,5 +1,4 @@
-# TurboLabel
-<img width="256" height="256" alt="up" src="https://github.com/user-attachments/assets/1db5f929-6af8-4b20-9326-15bcfb4cb262" />
+<img src="docs/banner/turbolabel-banner.png" alt="TurboLabel — 标注 + 质检一体：标得快，更要标得对。" />
 
 **标注 + 质检一体：标得快，更要标得对。**
 
