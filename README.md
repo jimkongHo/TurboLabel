@@ -1,11 +1,16 @@
 # TurboLabel
 <img width="256" height="256" alt="up" src="https://github.com/user-attachments/assets/1db5f929-6af8-4b20-9326-15bcfb4cb262" />
 
-开源的桌面标注与审核工具：直接读写 [LabelMe](https://github.com/wkentaro/labelme) 格式的 JSON 标注文件，集标注、审核抽检、批量修改、AI 辅助标注于一体，界面全中文。
+**标注 + 质检一体：标得快，更要标得对。**
 
-- **标注 + 审核一体**：在同一界面画框、改轮廓、改标签，也能对整个目录抽检、判定、记录审核耗时并导出报告。
-- **与 LabelMe 格式互通**：不改 `imagePath` / `shapes[]` / `imageData` 等通用字段，标注文件可以在其他 LabelMe 格式工具里继续使用。
-- **AI 辅助**：交互式分割（SAM 2.1）、自动检测 / 分割（YOLO 系列）、视频跟踪、标签推荐、错误标签检测，以及可执行脚本的 AI 助理。
+Windows 开箱即用的桌面标注与审核工具，直接读写 [LabelMe](https://github.com/wkentaro/labelme) 格式 JSON，界面全中文，不需要 Docker、不需要账号、不需要服务器。
+
+面向：个人开发者 / 国内小型标注团队 / 数据外包质检。
+
+- **审核闭环**：在同一界面完成「标注 → 抽检（顺序 / 随机 / 按比例）→ 合格 / 不合格判定 → 审核计时 → 导出报告」，不用再另开工具对着 JSON 肉眼核。
+- **AI 助理批量返工**：用一句中文描述需求（如「把所有 label 为 car 的改成 vehicle」），自动生成脚本批量修改整个目录的标注；执行前预览脚本并确认，执行后可一键回退（详见下方常见问题）。
+- **LabelMe 格式互通**：不改 `imagePath` / `shapes[]` / `imageData` 等通用字段，标完直接进 LabelMe 生态。
+- **AI 辅助标注**：交互式分割（SAM 2.1）、自动检测 / 分割（YOLO 系列）、视频跟踪、标签推荐、错误标签检测。
 - **本地优先**：数据不出本机；模型权重在你确认后才在线下载，并保存在当前用户目录下，与程序目录解耦。
 
 ## 界面预览
@@ -14,9 +19,22 @@
 
 ![TurboLabel 标注主界面](docs/screenshots/main-window.png)
 
-AI 助理：用自然语言描述需求，自动生成并执行脚本完成批量修改。
+AI 助理：一句中文描述需求，批量修改整个目录的标注，执行前确认、执行后可回退。
 
-![TurboLabel AI 助理](docs/screenshots/ai-assistant.png)
+![TurboLabel AI 助理批量修改](docs/screenshots/ai-assistant.png)
+
+## 和其他工具的差别
+
+| | TurboLabel | LabelMe | X-AnyLabeling | CVAT |
+|---|---|---|---|---|
+| 部署方式 | 克隆即用 / 解压即用 | pip 安装 | 安装包 / pip | 需 Docker + 账号 |
+| 界面语言 | 全中文 | 英文 | 英文（可切换中文等） | 英文为主（可切换） |
+| 标注结果格式 | LabelMe JSON | LabelMe JSON | 自有格式（可导出 LabelMe 等） | 自有格式（可导出） |
+| 内置审核抽检 / 判定 / 计时 / 报告 | ✅ | ❌ | ❌ | ✅（Review） |
+| 自然语言批量修改标注 | ✅ | ❌ | ❌ | ❌ |
+| LabelMe JSON 直接互通 | ✅ | ✅ | 需转换 | 需转换 |
+
+如果你只需要「画框」，上面任何一个工具都够用；如果你还要**对一批标注做抽检、出报告，或者在标错几千张后快速返工**，TurboLabel 是为这两件事设计的。
 
 ## 快速开始
 
@@ -27,6 +45,10 @@ AI 助理：用自然语言描述需求，自动生成并执行脚本完成批�
 
 ### 安装并运行
 
+**方式一（推荐给非开发者）**：到 [Releases](https://github.com/jimkongHo/TurboLabel/releases/latest) 下载 `TurboLabel-x.x.x-win64.zip`，解压后双击 `TurboLabel.exe`（若 Releases 页暂无附件，请先用方式二）。
+
+**方式二（源码运行）**：
+
 ```bash
 git clone https://github.com/jimkongHo/TurboLabel.git
 cd TurboLabel
@@ -34,7 +56,7 @@ pip install -r requirements.txt
 python TurboLabel.py
 ```
 
-不需要编译或打包，装好依赖后直接运行脚本即可。
+源码方式不需要编译或打包，装好依赖后直接运行脚本即可。
 
 ### 可选功能
 
@@ -66,6 +88,15 @@ python TurboLabel.py
 
 **打不开或界面显示异常？**
 请确认使用的是 PySide6 6.6 及以上版本，并在 Windows 10 / 11 上运行；提交 Issue 时请附上 Python、PySide6 版本与报错信息。
+
+**AI 助理生成的脚本会乱动我的文件吗？**
+
+- 脚本由你配置的大模型生成，执行前会在面板中展示脚本全文，需你在「确认执行」弹窗中确认后才会运行；
+- 脚本只作用于当前打开目录（或你在面板中指定的外部目录）内的 LabelMe JSON 与图片，写入目录以外的路径会被拦截；脚本禁止导入 `requests` / `urllib` / `socket` 等网络模块，不会访问网络；
+- 每次执行前自动备份被修改的 JSON 与图片，面板「回退」可撤销最近一次执行；
+- API Key 使用 Windows DPAPI 加密保存在本机，不会上传到任何第三方服务器（除你配置的模型接口外）。
+
+即便如此，仍建议先在目录副本上试跑一次大范围修改。
 
 ## 第三方组件与模型权重
 
@@ -102,5 +133,7 @@ python TurboLabel.py
 
 - 可自由使用、修改、分发与商用，需保留 `LICENSE` 与 `NOTICE` 文件，并在修改过的文件中注明。
 - 包含明确的专利授权与专利 retaliation 条款。
-- 程序运行时依赖的 PySide6（LGPL-3.0）、numpy、OpenCV、onnxruntime 等第三方库，以及用户自行下载的模型权重，均遵循其各自的许可证，不在本许可范围内；其中 YOLO 系列权重为 AGPL-3.0（见上节）。
+- **第三方许可证合规**：程序运行时依赖的 PySide6 / Qt（LGPL-3.0）、numpy（BSD-3-Clause）、OpenCV（Apache-2.0）、onnxruntime（MIT）等第三方库，均遵循其各自的许可证，不在本许可范围内；许可证全文与源码获取地址见 [`licenses/`](licenses/)。
+  - TurboLabel 以动态链接方式使用 PySide6 / Qt，不修改 Qt 库本身；你有权按 LGPL-3.0 用兼容版本的 Qt / PySide6 替换随发行包提供的那一份，TurboLabel 不做任何技术手段阻止这种替换，对应版本的 Qt 源码获取地址见 `licenses/README.md`。
+- 用户自行下载的模型权重受其各自的许可证约束，不在本许可范围内；其中 YOLO 系列权重为 AGPL-3.0（见上节）。
 - 「TurboLabel」名称及图标为项目所有者的标识，本许可证不授予其商标使用权。
